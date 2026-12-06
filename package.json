@@ -1,0 +1,1 @@
+{"description":"Vibe Check entry: a single main.ts that writes one sentence naming this codebase's own vibe to entry.txt.","license":"MIT","name":"u-pucuys-vibe-check-d15fe71b","scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
